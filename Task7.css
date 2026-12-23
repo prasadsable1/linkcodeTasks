@@ -20,9 +20,7 @@
     background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
     border: 10px solid white;
     border-radius: 70px;
-    margin-left: 100vw;
-    margin-top:100px;
-    margin-right: 100px;
+    margin-left: 100px;
 }
 #dot {
     width: 20px;
@@ -30,4 +28,8 @@
     background: white;
     border-radius: 50%;
     margin: -140px 0px 0px 140px;
+}
+body{
+    background-color: black;
+    padding: 100px;
 }
