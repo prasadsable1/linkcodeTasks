@@ -1,0 +1,21 @@
+body{
+    background-color: black;
+}
+.s1{
+   
+    height:200px;
+    width: 200px;
+    display:inline-block;
+}
+.s2{
+   position: relative;
+    top:200px; 
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBtWc-YMMMeDIhDzeH5zdrm6Zo-utdwxY9mVyt_1RpOw&s=10");
+    background-size: cover;
+}
+.s3{
+    
+    
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8R4V3PUGll-p-3pLTBDoi-ZXg4VXvoN5FFDrQxsPSIg&s=10");
+    background-size: cover;
+}
