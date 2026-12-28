@@ -1,0 +1,105 @@
+body{
+    margin: 50vh 0px 0px 50vw;
+    background: black;
+}
+
+#face {
+    height: 300px;
+    width: 300px;
+    background-color: #ffcc33;
+    border-radius: 50%;
+    position: relative;
+}
+
+#brow {
+  
+    top: 50px;
+    width: 100%;
+    position: relative;
+    
+}
+
+.b {
+    height: 8px;
+    width: 60px;
+    background-color: #8b4513;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0px 0px 0px 60px;
+    top: 80px;
+    animation: eyebrow 2s infinite ease-in-out;
+}
+
+
+#eye {
+    top: 80px;
+    width: 100%;
+    position: relative;
+    
+}
+
+.e {
+    height: 70px;
+    width: 55px;
+    background-color: white;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0px 0px 0px 60px;
+    top: 90px;
+}
+
+.dot {
+    margin: 20px 0px 0px 0px;
+    height: 24px;
+    width: 24px;
+    background-color: black;
+    border-radius: 50%;
+    animation: eyeball 3s infinite;
+}
+
+
+#mouth {
+    position: relative;
+    top: 120px;
+    left: 120px;
+    height: 22px;
+    width: 60px;
+    background-color: #8b1a1a;
+    border-radius: 50%;
+    animation: mouth 2s infinite ease-in-out;
+}
+
+
+@keyframes eyebrow {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+
+
+@keyframes eyeball {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-1px);
+    }
+    75% {
+        transform: translateX(32px);
+    }
+}
+
+
+@keyframes mouth {
+    0%, 100% {
+        transform: scaleY(1);
+    }
+    50% {
+        transform: scaleY(1.5);
+    }
+}
