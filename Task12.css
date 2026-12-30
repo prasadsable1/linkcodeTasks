@@ -1,0 +1,349 @@
+
+body {
+    height: 100vh;
+    background-color: black;
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.35),
+            rgba(0,0,0,0.5)
+        ),
+        url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADING */
+
+.heading {
+    text-align: center;
+    margin-top: 20px;
+
+    letter-spacing: 8px;
+    font-size: 28px;
+
+    text-shadow: 0 0 20px cyan;
+}
+
+.subtitle {
+    text-align: center;
+    margin-top: 10px;
+
+    color: #aaa;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+
+/* SOLAR SYSTEM */
+
+.solar-system {
+    height: 900px;
+    width: 900px;
+
+    position: absolute;
+
+    top: 53%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+}
+
+
+/* SUN */
+
+.sun {
+    height: 75px;
+    width: 75px;
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 30px orange,
+        0 0 70px yellow,
+        0 0 120px orange;
+}
+.sun img {
+    height: 100%;
+    width: 100%;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    animation: sunGlow 3s infinite alternate;
+}
+
+.sun span {
+    position: absolute;
+
+    top: 85px;
+    left: 20px;
+
+    font-size: 12px;
+    color: orange;
+    font-weight: bold;
+}
+
+
+/* SUN GLOW */
+
+@keyframes sunGlow {
+
+    from {
+        box-shadow: 0 0 15px orange;
+    }
+
+    to {
+        box-shadow: 0 0 55px yellow;
+    }
+
+}
+.orbit-plane {
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    border: 1px solid rgba(160, 200, 255, 0.35);
+
+    border-radius: 50%;
+
+    transform:
+        translate(-50%, -50%)
+        rotate(-15deg)
+        rotateX(48deg);
+
+}
+.revolver {
+
+    height: 100%;
+    width: 100%;
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    border-radius: 50%;
+
+    animation: revolve 10s linear infinite;
+}
+
+@keyframes revolve {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* PLANET CONTAINER */
+
+.planet-container {
+
+    position: absolute;
+
+    top: 0;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+
+    white-space: nowrap;
+}
+
+
+/* PLANET SELF ROTATION */
+
+.spin {
+
+    height: 28px;
+    width: 28px;
+
+    animation: selfRotate 8s linear infinite;
+}
+
+.spin img {
+
+    height: 100%;
+    width: 100%;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    display: block;
+
+    box-shadow: 0 0 12px rgba(255,255,255,0.5);
+}
+
+@keyframes selfRotate {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* PLANET NAMES */
+
+.planet-container span {
+
+    display: block;
+
+    margin-top: 7px;
+
+    font-size: 11px;
+    color: white;
+
+    text-shadow: 0 0 8px cyan;
+}
+
+.mercury {
+    width: 140px;
+    height: 100px;
+}
+
+.mercury .revolver {
+    animation-duration: 3s;
+}
+
+.mercury .spin {
+    animation-duration: 5s;
+}
+.venus {
+    width: 230px;
+    height: 165px;
+}
+
+.venus .revolver {
+    animation-duration: 5s;
+}
+
+.venus .spin {
+    animation-duration: 7s;
+}
+
+
+/* EARTH */
+
+.earth {
+    width: 320px;
+    height: 230px;
+}
+
+.earth .revolver {
+    animation-duration: 7s;
+}
+
+.earth .spin {
+    animation-duration: 6s;
+}
+
+
+/* MARS */
+
+.mars {
+    width: 410px;
+    height: 295px;
+}
+
+.mars .revolver {
+    animation-duration: 9s;
+}
+
+.mars .spin {
+    animation-duration: 7s;
+}
+
+
+/* JUPITER */
+
+.jupiter {
+    width: 510px;
+    height: 365px;
+}
+
+.jupiter .revolver {
+    animation-duration: 13s;
+}
+
+.jupiter .spin {
+    height: 43px;
+    width: 43px;
+    animation-duration: 4s;
+}
+
+
+/* SATURN */
+
+.saturn {
+    width: 620px;
+    height: 440px;
+}
+
+.saturn .revolver {
+    animation-duration: 17s;
+}
+
+.saturn .spin {
+    height: 40px;
+    width: 40px;
+    animation-duration: 5s;
+}
+
+
+/* URANUS */
+
+.uranus {
+    width: 730px;
+    height: 520px;
+}
+
+.uranus .revolver {
+    animation-duration: 21s;
+}
+
+.uranus .spin {
+    animation-duration: 6s;
+}
+
+
+/* NEPTUNE */
+
+.neptune {
+    width: 850px;
+    height: 610px;
+}
+
+.neptune .revolver {
+    animation-duration: 25s;
+}
+
+.neptune .spin {
+    animation-duration: 7s;
+}
+
+

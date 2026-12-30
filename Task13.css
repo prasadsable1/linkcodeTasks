@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f8;
+}
+
+/* Main Navbar */
+
+nav {
+    height: 80px;
+    width: 98%;
+    margin: 10px auto;
+
+    position: relative;
+
+    background-color: white;
+    border-radius: 20px;
+
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Logo */
+
+#img {
+    height: 65px;
+    width: 100px;
+
+    position: absolute;
+    top: 7px;
+    left: 25px;
+
+    object-fit: contain;
+}
+
+/* Middle Navigation */
+
+.sec {
+    position: absolute;
+    top: 20px;
+    left: 150px;
+}
+
+ul {
+    width: 650px;
+}
+
+/* Dropdown */
+
+select {
+    display: inline-block;
+
+    padding: 10px 12px;
+    margin: 0px 5px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: white;
+    color: #222;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    outline: none;
+
+    transition: all 0.3s ease;
+}
+
+/* Dropdown Hover */
+
+select:hover {
+    background-color: #f0e5ff;
+    color: #7d2ae8;
+
+    transform: translateY(-3px);
+}
+
+/* Dropdown Options */
+
+option {
+    background-color: white;
+    color: black;
+}
+
+/* Button Section */
+
+div.b1 {
+    position: absolute;
+    right: 25px;
+    top: 18px;
+}
+
+/* Common Button */
+
+button {
+    padding: 12px 20px;
+    margin: 0px 4px;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Login Button */
+
+.b2 {
+    background-color: #eeeeee;
+    color: #222;
+}
+
+.b2:hover {
+    background-color: #dedede;
+    transform: scale(1.05);
+}
+
+/* Signup Button */
+
+.b3 {
+    background-color: #8b3dff;
+    color: white;
+
+    box-shadow: 0px 4px 10px rgba(139, 61, 255, 0.3);
+}
+
+.b3:hover {
+    background-color: #00c4cc;
+
+    transform: scale(1.08);
+
+    box-shadow: 0px 5px 15px rgba(0, 196, 204, 0.4);
+}
